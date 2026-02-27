@@ -1,0 +1,5 @@
+{
+  "name": "Space Tasks",
+  "description": "A space-themed to-do list application built with vanilla JavaScript and functional programming principles.",
+  "requestFramePermissions": []
+}
